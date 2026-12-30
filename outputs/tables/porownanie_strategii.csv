@@ -1,0 +1,4 @@
+Strategia,Koszt calkowity,Oszczednosc_vs_brak_reakcji (%),Oszczednosc_vs_reakcja_wszystkie (%)
+Brak reakcji,48650,0.0,-245.32935831913684
+Reakcja na wszystkie,14088,71.04213771839672,0.0
+Random Forest,8331,82.87564234326824,40.86456558773424
