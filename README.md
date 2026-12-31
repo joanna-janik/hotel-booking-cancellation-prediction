@@ -226,7 +226,6 @@ W projekcie wykorzystano:
 - Pandas,
 - NumPy,
 - Matplotlib,
-- Seaborn,
 - Scikit-learn,
 - Git i GitHub,
 - Visual Studio Code.
@@ -253,7 +252,9 @@ hotel-booking-cancellation-prediction/
 │
 ├── src/
 │   ├── data_loader.py
-│   └── features.py
+│   ├── features.py
+│   ├── models.py
+│   └── evaluation.py
 │
 └── outputs/
     ├── figures/
