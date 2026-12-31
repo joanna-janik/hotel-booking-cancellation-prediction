@@ -1,3 +1,4 @@
+
 from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline
 from sklearn.impute import SimpleImputer
@@ -73,8 +74,11 @@ def utworz_preprocessor(
 # funkcja tworząca model Logistic Regression
 def utworz_model_logistyczny(
     kolumny_numeryczne,
-    kolumny_kategoryczne
+    kolumny_kategoryczne,
+    config
 ):
+    parametry = config["models"]["logistic_regression"]
+
     preprocessor = utworz_preprocessor(
         kolumny_numeryczne,
         kolumny_kategoryczne,
@@ -84,8 +88,8 @@ def utworz_model_logistyczny(
     model = Pipeline(steps=[
         ("preprocessor", preprocessor),
         ("classifier", LogisticRegression(
-            max_iter=1000,
-            random_state=42
+            max_iter=parametry["max_iter"],
+            random_state=parametry["random_state"]
         ))
     ])
 
@@ -95,8 +99,11 @@ def utworz_model_logistyczny(
 # funkcja tworząca model Random Forest
 def utworz_model_random_forest(
     kolumny_numeryczne,
-    kolumny_kategoryczne
+    kolumny_kategoryczne,
+    config
 ):
+    parametry = config["models"]["random_forest"]
+
     preprocessor = utworz_preprocessor(
         kolumny_numeryczne,
         kolumny_kategoryczne,
@@ -106,9 +113,9 @@ def utworz_model_random_forest(
     model = Pipeline(steps=[
         ("preprocessor", preprocessor),
         ("classifier", RandomForestClassifier(
-            n_estimators=300,
-            random_state=42,
-            n_jobs=-1
+            n_estimators=parametry["n_estimators"],
+            random_state=parametry["random_state"],
+            n_jobs=parametry["n_jobs"]
         ))
     ])
 
