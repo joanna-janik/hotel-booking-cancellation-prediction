@@ -83,7 +83,21 @@ Przeprowadzono przygotowanie danych do modelowania, obejmujące:
 
 Nie usuwano automatycznie wszystkich obserwacji odstających ani rekordów zawierających braki danych.
 
-### 4.3. Podział danych i zapobieganie data leakage
+### 4.3. Konfiguracja projektu
+
+Parametry eksperymentu zostały zebrane w centralnym pliku `config.yaml`, który umożliwia zarządzanie konfiguracją projektu bez konieczności wprowadzania zmian w wielu miejscach kodu.
+
+Plik zawiera:
+- ustawienia losowości wykorzystywane podczas modelowania,
+- proporcję podziału danych na zbiór treningowy i testowy,
+- liczbę chronologicznych podziałów walidacyjnych,
+- parametry modeli Logistic Regression i Random Forest,
+- zakres testowanych progów decyzyjnych,
+- scenariusze kosztów biznesowych.
+
+Konfiguracja jest wczytywana w notatnikach i wykorzystywana do przekazywania odpowiednich parametrów do procesów przygotowania danych, modelowania i analizy wyników.
+
+### 4.4. Podział danych i zapobieganie data leakage
 
 W projekcie zastosowano chronologiczny podział danych na:
 
@@ -101,7 +115,7 @@ W celu ograniczenia ryzyka data leakage:
 - podczas walidacji krzyżowej preprocessing był dopasowywany osobno w każdym foldzie,
 - predykcje OOF wykorzystano do wyboru progu decyzyjnego.
 
-### 4.4. Preprocessing i przygotowanie cech
+### 4.5. Preprocessing i przygotowanie cech
 
 Do modelowania wykorzystano 28 cech objaśniających:
 
@@ -121,7 +135,7 @@ Zastosowano następujące metody przetwarzania danych:
 
 Przetwarzanie danych zrealizowano z wykorzystaniem `Pipeline` i `ColumnTransformer` z biblioteki Scikit-learn.
 
-### 4.5. Budowa i porównanie modeli
+### 4.6. Budowa i porównanie modeli
 
 W projekcie porównano dwa modele klasyfikacyjne:
 
@@ -134,7 +148,7 @@ W projekcie porównano dwa modele klasyfikacyjne:
 - wykorzystujący 300 drzew,
 - umożliwiający identyfikację bardziej złożonych zależności w danych.
 
-### 4.6. Walidacja modeli
+### 4.7. Walidacja modeli
 
 Zastosowano pięć chronologicznych podziałów walidacyjnych.
 
@@ -147,7 +161,7 @@ Modele oceniano za pomocą metryk:
 
 Dla modelu Random Forest wygenerowano dodatkowo predykcje out-of-fold (OOF), obejmujące 80 180 obserwacji.
 
-### 4.7. Wybór progu decyzyjnego według kosztu biznesowego
+### 4.8. Wybór progu decyzyjnego według kosztu biznesowego
 
 Zamiast automatycznie przyjmować standardowy próg 0,5, przeprowadzono analizę 100 progów decyzyjnych w zakresie od 0,01 do 1,00, z krokiem 0,01.
 
@@ -176,7 +190,7 @@ Najkorzystniejsze progi uzyskane na podstawie predykcji OOF:
 
 W dalszej ocenie przyjęto scenariusz podstawowy (5:1) i próg decyzyjny 0,14.
 
-### 4.8. Końcowa ocena modelu
+### 4.9. Końcowa ocena modelu
 
 Model Random Forest wytrenowano na całym zbiorze treningowym, a następnie oceniono na niezależnym zbiorze testowym, którego nie wykorzystywano do wyboru progu decyzyjnego.
 
