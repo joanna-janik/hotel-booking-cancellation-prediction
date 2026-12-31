@@ -240,6 +240,7 @@ hotel-booking-cancellation-prediction/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
+├── config.yaml
 │
 ├── data/
 │   ├── raw/
