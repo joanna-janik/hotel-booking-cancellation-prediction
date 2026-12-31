@@ -149,7 +149,7 @@ Dla modelu Random Forest wygenerowano dodatkowo predykcje out-of-fold (OOF), obe
 
 ### 4.7. Wybór progu decyzyjnego według kosztu biznesowego
 
-Zamiast automatycznie przyjmować standardowy próg 0,5, przeprowadzono analizę 99 progów decyzyjnych w zakresie od 0,01 do 0,99.
+Zamiast automatycznie przyjmować standardowy próg 0,5, przeprowadzono analizę 100 progów decyzyjnych w zakresie od 0,01 do 1,00, z krokiem 0,01.
 
 Przyjęto trzy scenariusze kosztowe:
 
