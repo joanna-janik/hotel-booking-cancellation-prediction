@@ -329,13 +329,3 @@ Antonio, N., de Almeida, A., Nunes, L. (2019). *Hotel booking demand datasets*. 
 https://doi.org/10.1016/j.dib.2018.11.126
 
 Zbiór danych został udostępniony w serwisie Kaggle i opiera się na danych opisanych w powyższej publikacji.
-
-## 10. Status projektu
-
-**Etap modelowania i oceny predykcyjnej został przeprowadzony.**
-
-Wybrano model Random Forest oraz próg decyzyjny 0,14 w podstawowym scenariuszu kosztowym 5:1.
-
-Uzyskane wyniki wskazują na możliwość wykorzystania modelowania predykcyjnego do wspierania zarządzania ryzykiem anulacji rezerwacji hotelowych.
-
-Trwa końcowe porządkowanie repozytorium i dokumentacji projektu.
