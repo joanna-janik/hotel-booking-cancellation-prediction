@@ -226,7 +226,6 @@ W projekcie wykorzystano:
 - Pandas,
 - NumPy,
 - Matplotlib,
-- Seaborn,
 - Scikit-learn,
 - Git i GitHub,
 - Visual Studio Code.
