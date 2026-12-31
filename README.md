@@ -289,10 +289,10 @@ Folder `outputs/` zawiera wyniki analiz, tabele, predykcje oraz wykresy wykorzys
 
 ## 7. Odtworzenie projektu
 
-Aby odtworzyć projekt:
+Aby odtworzyć projekt należy:
 
 1. Sklonować repozytorium.
-2. Pobranie zapisanych modeli
+2. Pobrać zapisanych modeli
 
 Modele uczenia maszynowego są przechowywane z wykorzystaniem Git LFS (Large File Storage). Aby pobrać ich rzeczywiste pliki, należy mieć zainstalowany Git LFS, a następnie wykonać:
 
