@@ -292,25 +292,36 @@ Folder `outputs/` zawiera wyniki analiz, tabele, predykcje oraz wykresy wykorzys
 Aby odtworzyć projekt:
 
 1. Sklonować repozytorium.
-2. Przygotować środowisko Python.
-3. Sprawdzić i w razie potrzeby dostosować parametry eksperymentu w pliku `config.yaml`.
-4. Zainstalować wymagane biblioteki:
+2. Pobranie zapisanych modeli
+
+Modele uczenia maszynowego są przechowywane z wykorzystaniem Git LFS (Large File Storage). Aby pobrać ich rzeczywiste pliki, należy mieć zainstalowany Git LFS, a następnie wykonać:
+
+```bash
+git lfs install
+git lfs pull
+```
+
+Pobranie repozytorium jako zwykłego archiwum ZIP z GitHuba może nie zawierać rzeczywistych plików modeli.
+
+3. Przygotować środowisko Python.
+4. Sprawdzić i w razie potrzeby dostosować parametry eksperymentu w pliku `config.yaml`.
+5. Zainstalować wymagane biblioteki:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-5. Pobrać zbiór Hotel Booking Demand z Kaggle:
+6. Pobrać zbiór Hotel Booking Demand z Kaggle:
 
 https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand
 
-6. Umieścić plik `hotel_bookings.csv` w katalogu:
+7. Umieścić plik `hotel_bookings.csv` w katalogu:
 
 ```text
 data/raw/hotel_bookings.csv
 ```
 
-7. Uruchamiać notebooki w kolejności od `00_pozyskanie_danych.ipynb` do `04_wyniki_i_wykresy.ipynb`.
+8. Uruchamiać notebooki w kolejności od `00_pozyskanie_danych.ipynb` do `04_wyniki_i_wykresy.ipynb`.
 
 Dane nie są przechowywane w repozytorium ze względu na ich rozmiar i sposób zarządzania plikami źródłowymi.
 
