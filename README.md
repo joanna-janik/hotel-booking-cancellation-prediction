@@ -293,23 +293,24 @@ Aby odtworzyć projekt:
 
 1. Sklonować repozytorium.
 2. Przygotować środowisko Python.
-3. Zainstalować wymagane biblioteki:
+3. Sprawdzić i w razie potrzeby dostosować parametry eksperymentu w pliku `config.yaml`.
+4. Zainstalować wymagane biblioteki:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Pobrać zbiór Hotel Booking Demand z Kaggle:
+5. Pobrać zbiór Hotel Booking Demand z Kaggle:
 
 https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand
 
-5. Umieścić plik `hotel_bookings.csv` w katalogu:
+6. Umieścić plik `hotel_bookings.csv` w katalogu:
 
 ```text
 data/raw/hotel_bookings.csv
 ```
 
-6. Uruchamiać notebooki w kolejności od `00_pozyskanie_danych.ipynb` do `04_wyniki_i_wykresy.ipynb`.
+7. Uruchamiać notebooki w kolejności od `00_pozyskanie_danych.ipynb` do `04_wyniki_i_wykresy.ipynb`.
 
 Dane nie są przechowywane w repozytorium ze względu na ich rozmiar i sposób zarządzania plikami źródłowymi.
 
