@@ -227,6 +227,8 @@ W projekcie wykorzystano:
 - NumPy,
 - Matplotlib,
 - Scikit-learn,
+- PyYAML,
+- Joblib,
 - Git i GitHub,
 - Visual Studio Code.
 
@@ -260,6 +262,10 @@ hotel-booking-cancellation-prediction/
     ├── figures/
     ├── tables/
     └── models/
+        ├── logistic_regression/
+        │   └── model.joblib
+        └── random_forest/
+            └── model.joblib
 ```
 
 Dane źródłowe i przetworzone znajdują się lokalnie w katalogu `data/` i nie są udostępniane w repozytorium GitHub.
